@@ -1,0 +1,128 @@
+/* Professional, responsive, international footer styles */
+.desktop-footer {
+  background: #070c25;
+  color: white;
+  padding: 32px 0 0 0;
+  width: 100%;
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  background: #10163a;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+  padding: 24px 8px 8px 8px;
+}
+
+.footer-column {
+  background: #181e3a;
+  border-radius: 12px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
+  width: 48%;
+  min-width: 160px;
+  margin-bottom: 18px;
+  padding: 18px 10px 10px 10px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-column h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+.footer-column ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.footer-column li {
+  margin-bottom: 8px;
+}
+
+.footer-column a {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  color: #b0b3b8;
+  transition: color 0.2s, font-size 0.2s;
+  display: block;
+  padding: 4px 0;
+}
+
+.footer-column a:hover,
+.footer-column a:focus {
+  color: #8ee4f7;
+  font-size: 1.08rem;
+}
+
+.footer-info {
+  text-align: center;
+  font-size: 1rem;
+  color: #e1e1e1;
+  padding: 18px 0 8px 0;
+  margin-top: 0;
+}
+
+.footer-info > p {
+  margin: 0 0 8px 0;
+  font-size: 1rem;
+}
+
+.footer-info > p > a {
+  color: #8ee4f7;
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  .footer-container {
+    flex-direction: row;
+    gap: 10px;
+    padding: 16px 4px 4px 4px;
+  }
+  .footer-column {
+    width: 48%;
+    min-width: 140px;
+    margin-bottom: 14px;
+    padding: 14px 6px 8px 6px;
+    font-size: 0.98rem;
+    text-align: left;
+  }
+  .footer-info {
+    font-size: 0.98rem;
+    padding: 12px 0 6px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px 2px 2px 2px;
+  }
+  .footer-column {
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 10px;
+    padding: 10px 4px 6px 4px;
+    font-size: 0.97rem;
+    text-align: left;
+  }
+  .footer-info {
+    font-size: 0.97rem;
+    padding: 8px 0 4px 0;
+  }
+}

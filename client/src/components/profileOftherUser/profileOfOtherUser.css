@@ -1,0 +1,101 @@
+.ProfileOfOtherUser {
+  width: 100%;
+}
+
+.user_wrapper {
+  width: 100%;
+  text-align: center;
+  margin: 65px auto 0;
+  padding: 1rem;
+}
+
+.user_wrapper .user_image {
+  width: 100%;
+  margin: 1rem auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.user_wrapper .user_image img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  border-radius: 50%;
+}
+
+.user_wrapper .user_image span {
+  font-weight: 600;
+  color: rgb(39, 39, 39);
+  margin-top: 7px;
+}
+
+.user_wrapper .user_about {
+  color: black;
+  font-size: 1rem;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.aboutn {
+  font-size: 1.5rem;
+  margin: 1rem 0;
+}
+
+@media (min-width: 600px) {
+  .user_wrapper {
+    width: 85%;
+    padding: 2rem;
+  }
+  .user_wrapper .user_image img,
+  .imgpro {
+    max-width: 300px;
+  }
+  .aboutn {
+    font-size: 2rem;
+  }
+  .user_wrapper .user_about {
+    font-size: 1.1rem;
+  }
+}
+@media screen and (max-width: 440px) {
+  .aboutn {
+    margin-top: 400px;
+  }
+  .user_about {
+    margin-top: 280px;
+  }
+  .marg {
+    margin-top: 300px;
+  }
+}
+@media screen and (max-width: 440px) {
+  .aboutn {
+    margin-top: 400px;
+  }
+  .user_about {
+    margin-top: 280px;
+  }
+  .marg {
+    margin-top: 350px;
+  }
+}
+
+.imgpro {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  border-radius: 50%;
+}
+
+.user_about {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.cent {
+  text-align: center;
+  cursor: pointer;
+  margin-top: 15px;
+}
+.user_wrapper {
+  margin: auto;
+}
